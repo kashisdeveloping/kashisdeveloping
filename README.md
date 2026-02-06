@@ -1,7 +1,4 @@
-## Hi there 👋
-
-<!--
-**kashisdeveloping/kashisdeveloping** is a ✨ _special_ ✨ repo# 💫 About Me:
+# 💫 About Me:
 # Hey there! I'm KASH👋<br><br>I'm a hobbyist developer who loves building things just for the fun of it. <br>When I'm not staring at a code editor, you can find me [Your Hobby, e.g., gaming, hiking, or cooking].<br><br>### 🛠️ What I'm playing with lately:<br>* **Languages:**Python, JavaScript, or GO<br><br>### 🧪 Fun Labs:<br>* 🚀 https://github.com/kashisdeveloping/kash-ghost - A weird thing I built to solve anonymity.<br><br>### ⚡ Random Fact:<br>* The Netherlands has the lowest cyber crime rate, whilst Russia has the highest<br>
 
 
@@ -18,16 +15,4 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=kashisdeveloping&icon=6&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->sitory because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
